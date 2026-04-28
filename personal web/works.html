@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Works - Taman Agrovet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <div class="header-left">
+                <div class="logo">
+                    <img src="image/Logo.png" alt="Logo">
+                    <span>Taman Agrovet</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">ABOUT</a></li>
+                        <li><a href="works.html" style="color:#000;">WORKS</a></li>
+                        <li><a href="media.html">COMPANY</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="lang-switch">EN</div>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">Livestock Management</h2>
+        <div class="job-grid">
+            <div class="job-img">
+                <img src="image/feed.jpeg" alt="My Job">
+            </div>
+            <div class="job-text">
+                <h3>My job</h3>
+                <p>The Livestock Management is primarily responsible for the daily care of all the animals in the park, including feeding them regularly, cleaning their habitats, monitoring their health, and maintaining the cleanliness and safety of the enclosures. They are also responsible for providing basic explanations of animal habits, assisting park management and visitor guidance, and ensuring the healthy growth of the animals and the ecological order of the park.</p>
+                <a href="#" class="btn-outline" onclick="toggleAnimalGallery(event, this)">See more</a>
+            </div>
+        </div>
+
+        <div id="animalGallery" class="hidden-gallery">
+            <h4 style="text-align: center; margin: 40px 0 20px; font-size: 1.2rem;">Animals in the Park</h4>
+            <div class="gallery-grid">
+                <img src="image/A1.jpeg" alt="Animal">
+                <img src="image/A2.jpeg" alt="Animal">
+                <img src="image/A3.jpeg" alt="Animal">
+                <img src="image/A4.jpeg" alt="Animal">
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2 class="section-title">Daily Work Portfolio</h2>
+        <div class="portfolio-grid" id="portfolioGrid">
+            <div class="portfolio-item"><img src="image/work1.jpeg" alt="Work"><div class="portfolio-text"><h4>Feeding Time</h4></div></div>
+            <div class="portfolio-item"><img src="image/work2.jpeg" alt="Work"><div class="portfolio-text"><h4>Feeding Time</h4><p>2026.4.25</p></div></div>
+            <div class="portfolio-item"><img src="image/work3.jpeg" alt="Work"><div class="portfolio-text"><h4>Feeding Time</h4><p>2026.4.25</p></div></div>
+            <div class="portfolio-item"><img src="image/work4.jpeg" alt="Work"><div class="portfolio-text"><h4>Inspection Time</h4><p>2026.4.25</p></div></div>
+            <div class="portfolio-item hidden-item"><img src="image/work5.jpeg" alt="Work"><div class="portfolio-text"><h4>Feeding Time</h4><p>2026.4.25</p></div></div>
+            <div class="portfolio-item hidden-item"><img src="image/work7.jpeg" alt="Work"><div class="portfolio-text"><h4>Inspection Time</h4><p>2026.4.25</p></div></div>
+            <div class="portfolio-item hidden-item"><img src="image/work8.jpg" alt="Work"><div class="portfolio-text"><h4>Guidance Time</h4><p>2026.4.25</p></div></div>
+            <div class="portfolio-item hidden-item"><img src="image/work9.jpeg" alt="Work"><div class="portfolio-text"><h4>Guidance Time</h4><p>2026.4.25</p></div></div>
+        </div>
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="#" class="btn-outline-large" id="loadMoreBtn" onclick="showMorePortfolio(event)">See more</a>
+        </div>
+    </section>
+
+    <footer class="container">
+        <div class="footer-inner">
+            <div class="footer-text">Welcome me</div>
+            <div>Made with JINLEI</div>
+            <div class="footer-text">Join and feel me</div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAnimalGallery(event, btnElement) {
+            event.preventDefault();
+            var gallery = document.getElementById("animalGallery");
+            if (gallery.classList.contains("show")) {
+                gallery.classList.remove("show");
+                btnElement.innerText = "See more";
+            } else {
+                gallery.classList.add("show");
+                btnElement.innerText = "Show less";
+            }
+        }
+        function showMorePortfolio(event) {
+            event.preventDefault();
+            var hiddenItems = document.querySelectorAll(".hidden-item");
+            hiddenItems.forEach(function(item) { item.classList.add("show-item"); });
+            event.target.style.display = "none";
+        }
+    </script>
+</body>
+</html>

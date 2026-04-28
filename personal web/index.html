@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>About Me - Taman Agrovet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header>
+        <div class="container header-inner">
+            <div class="header-left">
+                <div class="logo">
+                    <img src="image/Logo.png" alt="Logo">
+                    <span>Taman Agrovet</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html" style="color:#000;">ABOUT</a></li>
+                        <li><a href="works.html">WORKS</a></li>
+                        <li><a href="media.html">COMPANY</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="lang-switch">EN</div>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="section-title">ABOUT ME</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <h3>Personal Biography</h3>
+                <p>I currently work at Taman Agrovet as an animal care and livestock manager. My core professional skill is animal health maintenance, and I am fully responsible for daily livestock management, regular animal health checks, and basic animal care work in the agrovet park. I devote myself to ensuring the healthy growth of all animals in the park and completing all daily work tasks carefully.</p>
+                <p>I am a nature-loving, responsible and careful person with great patience for animals. I always take my work seriously and strive to do my job well every day. In my spare time, my hobby is fishing, which helps me relax and keep a positive working attitude. I have not received any work awards yet, but I keep learning and improving my professional skills to provide better care for animals in the park.</p>
+                <a href="javascript:void(0);" class="btn" onclick="openModal()">See more</a>
+            </div>
+            <div class="about-image">
+                <img src="image/photo.jpg" alt="Profile">
+                <div class="about-image-badge">
+                    <div class="badge-title">Fore</div>
+                    <div class="badge-year">2023</div>
+                    <div style="font-size: 0.8rem; margin: 5px 0; color: #888;">To</div>
+                    <div class="badge-year">2026</div>
+                    <div class="badge-side-text">Join the park</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" style="margin-top: 60px;">
+        <h2 class="section-title">Personal Traits</h2>
+        <div class="Traits-wrapper">
+            <div class="Traits-image">
+                <img src="image/tgt.jpg" alt="Personal Traits">
+            </div>
+            <div class="Traits-list">
+                <div class="Traits-item">
+                    <div class="Traits-info">
+                        <h4>Easygoing Personality</h4>
+                        <p>Friendly and approachable. Easy to communicate with and relaxed, readily agreeable to take photos and ask questions.</p>
+                    </div>
+                    <div class="trait-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8 14s1.5 2 4 2 4-2 4-2"></path><line x1="9" y1="9" x2="9.01" y2="9"></line><line x1="15" y1="9" x2="15.01" y2="9"></line></svg>
+                    </div>
+                </div>
+                <div class="Traits-item">
+                    <div class="Traits-info">
+                        <h4>Calm and Reliable</h4>
+                        <p>Steady in work meticulous in daily tasks. Unassuming in conduct.</p>
+                    </div>
+                    <div class="trait-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                    </div>
+                </div>
+                <div class="Traits-item">
+                    <div class="Traits-info">
+                        <h4>Warm and Generous</h4>
+                        <p>Willing to proactively introduce the park's content. Actively assist visitors and those with interview needs.</p>
+                    </div>
+                    <div class="trait-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="container">
+        <div class="footer-inner">
+            <div class="footer-text">Welcome me</div>
+            <div>Made with JINLEI</div>
+            <div class="footer-text">Join and feel me</div>
+        </div>
+    </footer>
+
+    <div id="personalModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h3 style="margin-bottom: 25px; font-size: 1.3rem;">Personal Details</h3>
+            <ul class="info-list">
+                <li><span>Name:</span> <span>MUHAMMAD AMIRUL AIMAN BIN MOHAMAD ZAINI</span></li>
+                <li><span>Age:</span> <span>23 Years Old</span></li>
+                <li><span>Working Years:</span> <span>3 Years (Since 2023)</span></li>
+                <li><span>Role:</span> <span>Animal keepers</span></li>
+                <li><span>Hobby:</span> <span>Fishing</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        var modal = document.getElementById("personalModal");
+        function openModal() { modal.style.display = "flex"; }
+        function closeModal() { modal.style.display = "none"; }
+        window.onclick = function(event) { if (event.target == modal) { modal.style.display = "none"; } }
+    </script>
+</body>
+</html>
